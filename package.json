@@ -1,0 +1,1 @@
+{"description":"Proof demo: slot booking with hold, past-slot guard and idempotent payments","engines":{"node":">=18"},"name":"hudle-proof-slot-booking","scripts":{"start":"node server.js","test":"node --test"},"version":"1.0.0"}
