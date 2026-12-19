@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slot Booking Done Right — Proof Demo</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>🏸 Slot Booking, Done Right</h1>
+<p>A ready customer should never lose a slot after paying. This demo shows the fix.</p></header>
+
+<section id="summary" class="card hidden">
+  <h2>Your booking summary <span class="note">(shown before login — no surprises)</span></h2>
+  <p id="summaryText"></p>
+  <p id="countdown" class="countdown"></p>
+  <button id="payBtn">Pay &amp; confirm (simulated)</button>
+  <button id="secondUserBtn" class="secondary">👥 Simulate: another user tries this slot</button>
+  <p id="actionResult"></p>
+</section>
+
+<main id="grid"></main>
+<footer>Past slots are disabled · Clicking a slot holds it for 5 minutes · Duplicate payment webhooks are ignored</footer>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+body{font-family:system-ui,sans-serif;max-width:900px;margin:0 auto;padding:20px;background:#f7f9fc;color:#14213d}
+.card{background:#fff;border:2px solid #2563eb;border-radius:12px;padding:16px;margin:16px 0}
+.hidden{display:none}.note{font-size:.8em;color:#666;font-weight:normal}
+.countdown{font-weight:700;color:#b45309}
+button{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:10px 16px;cursor:pointer;margin-right:8px}
+button.secondary{background:#475569}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slot{background:#dcfce7;color:#14532d;min-width:110px}
+.slot.past{background:#e5e7eb;color:#9ca3af;cursor:not-allowed}
+.slot.held{background:#fef3c7;color:#92400e;cursor:not-allowed}
+.slot.booked{background:#fee2e2;color:#991b1b;cursor:not-allowed}
+footer{margin-top:24px;color:#666;font-size:.9em}
