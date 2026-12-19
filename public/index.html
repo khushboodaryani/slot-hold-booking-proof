@@ -1,20 +1,49 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Slot Booking Done Right — Proof Demo</title><link rel="stylesheet" href="style.css"></head>
+<title>CourtBook — Slot Booking, Done Right</title><link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></head>
 <body>
-<header><h1>🏸 Slot Booking, Done Right</h1>
-<p>A ready customer should never lose a slot after paying. This demo shows the fix.</p></header>
-
-<section id="summary" class="card hidden">
-  <h2>Your booking summary <span class="note">(shown before login — no surprises)</span></h2>
-  <p id="summaryText"></p>
-  <p id="countdown" class="countdown"></p>
-  <button id="payBtn">Pay &amp; confirm (simulated)</button>
-  <button id="secondUserBtn" class="secondary">👥 Simulate: another user tries this slot</button>
-  <p id="actionResult"></p>
-</section>
-
-<main id="grid"></main>
-<footer>Past slots are disabled · Clicking a slot holds it for 5 minutes · Duplicate payment webhooks are ignored</footer>
-<script src="app.js"></script>
-</body></html>
+<header class="topbar"><div class="wrap topbar-in">
+<div class="logo"><span class="logo-mark">🏸</span> CourtBook</div>
+<nav><span>Venues</span><span>Activities</span><span class="active">Book a court</span></nav>
+<div class="avatar">K</div></div></header>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">PROOF DEMO · SLOT BOOKING, DONE RIGHT</p>
+<h1>A ready customer should never<br>lose a slot after paying.</h1>
+<p class="sub">Pick a slot and it's held for you while you pay. Nobody else can book it, nobody gets charged twice, and past slots can't be selected.</p>
+<div class="trust"><span>✓ 5-minute hold</span><span>✓ No double charge</span><span>✓ Clear price before login</span></div>
+</div></section>
+<main class="wrap layout">
+<div class="main-col">
+<section class="venue card"><div class="venue-img">🏸</div><div class="venue-info">
+<div class="venue-head"><h2>Smash Arena, Rohini</h2><span class="rating">★ 4.6</span></div>
+<p class="muted">📍 Sector 9, Rohini, Delhi · Badminton · Indoor wooden courts</p>
+<div class="tags"><span>Parking</span><span>Changing room</span><span>Racket rental</span><span>AC</span></div>
+</div></section>
+<section class="card">
+<div class="row between"><h3>Choose your slot</h3><span class="date-pill" id="datePill">Today</span></div>
+<div class="tabs" id="courtTabs"></div>
+<div class="legend"><span><i class="dot available"></i>Available</span><span><i class="dot held"></i>Held</span><span><i class="dot booked"></i>Booked</span><span><i class="dot past"></i>Past</span></div>
+<div id="grid" class="slots"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+</section></div>
+<aside class="summary card">
+<h3>Booking summary</h3>
+<div id="emptySummary" class="empty">👈 Select an available slot.<br><span>Price and timing shown before login — no surprises.</span></div>
+<div id="filledSummary" class="hidden">
+<div class="sum-row"><span>Venue</span><b>Smash Arena, Rohini</b></div>
+<div class="sum-row"><span>Court</span><b id="sumCourt">—</b></div>
+<div class="sum-row"><span>Time</span><b id="sumTime">—</b></div>
+<div class="sum-row"><span>Duration</span><b>1 hour</b></div><hr>
+<div class="sum-row"><span>Court fee</span><span id="sumFee">—</span></div>
+<div class="sum-row"><span>Platform fee</span><span class="free">FREE</span></div>
+<div class="sum-row total"><span>Total</span><b id="sumTotal">—</b></div>
+<div class="hold-box"><span class="pulse"></span><span id="countdown">Slot held for you</span><div class="bar"><div id="holdBar"></div></div></div>
+<button id="payBtn" class="pay">Pay &amp; confirm →</button>
+<button id="secondUserBtn" class="ghost">👥 Simulate: another user tries this slot</button>
+<p class="secure">🔒 Payment simulated · duplicate webhooks are ignored</p>
+</div>
+<div id="actionResult" class="result hidden"></div>
+</aside></main>
+<footer class="wrap">Past slots disabled · Slot held 5 minutes · Duplicate webhooks ignored · Proof demo by Khushboo Daryani</footer>
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script></body></html>
